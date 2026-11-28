@@ -10,7 +10,7 @@ Résultat du test de charge : le débit passe de **16 à 29,6 requêtes/s**, et 
 
 **Vidéo de démonstration :** [à ajouter](#)
 
-**Rapport complet avec captures :** [Rapport.pdf](Rapport.pdf)
+**Rapport complet avec captures :** [Rapport.pdf](Rapport.pdf.pdf)
 
 ---
 
